@@ -1,0 +1,30 @@
+{
+  "watch_directory": "C:/Users/user/Downloads",
+  "target_directory": "C:/Users/user/Desktop/自動整理",
+  "rules": {
+    "Documents": {
+      "extensions": [".pdf", ".docx", ".xlsx", ".pptx", ".txt", ".md"],
+      "sub_path_format": "1_文件檔案/%Y-%m"
+    },
+    "Media": {
+      "extensions": [".jpg", ".png", ".gif", ".jpeg"],
+      "sub_path_format": "2_圖片影像/%Y-%m"
+    },
+    "Videos": {
+      "extensions": [".mp4", ".mkv", ".avi", ".mov"],
+      "sub_path_format": "3_影片影音/%Y-%m"
+    },
+    "SourceCode": {
+      "extensions": [".py", ".html", ".css", ".js", ".json", ".cpp"],
+      "sub_path_format": "4_程式專案/%Y-%m"
+    },
+    "Archives": {
+      "extensions": [".zip", ".rar", ".7z", ".tar.gz"],
+      "sub_path_format": "5_壓縮檔案/%Y-%m"
+    },
+    "Executables": {
+      "extensions": [".exe", ".msi", ".dmg", ".pkg"],
+      "sub_path_format": "6_安裝軟體/%Y-%m"
+    }
+  }
+}
